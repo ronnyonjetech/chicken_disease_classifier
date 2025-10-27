@@ -1,8 +1,8 @@
-tensorflow
+tensorflow==2.14.0
 pandas 
 dvc
 notebook
-numpy
+numpy<2
 matplotlib
 seaborn
 python-box==6.0.2
